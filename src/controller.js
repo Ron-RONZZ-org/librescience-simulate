@@ -9,8 +9,8 @@ function readInitial(el) {
 
 export function create({ root = document, state = {} } = {}) {
   const listeners = new Map();
-  const controls = [...root.querySelectorAll('lss-stage, lss-button, lss-slider, lss-toggle, lss-select, lss-segmented, lss-stepper, lss-tabs, lss-drag-surface, lss-readout, lss-math')
-    .filter((el) => el.tagName.toLowerCase() !== 'lss-stage')];
+  const controls = [...root.querySelectorAll('lss-stage, lss-button, lss-slider, lss-toggle, lss-select, lss-segmented, lss-stepper, lss-tabs, lss-drag-surface, lss-readout, lss-math')]
+    .filter((el) => el.tagName.toLowerCase() !== 'lss-stage');
   const named = controls.filter((el) => el.tagName.toLowerCase() !== 'lss-button' && el.hasAttribute('name'));
   const readouts = controls.filter((el) => el.tagName.toLowerCase() === 'lss-readout');
 
