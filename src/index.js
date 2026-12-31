@@ -7,6 +7,7 @@ defineElements();
 ensureStyles();
 
 export const version = '1.0.0';
+export { create, renderMath, ensureStyles };
 
 const api = { version, create, renderMath, ensureStyles };
 if (typeof globalThis !== 'undefined') {
