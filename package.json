@@ -1,0 +1,19 @@
+{
+  "name": "librescience-simulate",
+  "version": "1.0.0",
+  "description": "Libre Science Simulate — interactive figure runtime (controls, state, math, house tokens)",
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/contract.test.mjs && node tests/conformance.mjs"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.49.0"
+  }
+}
